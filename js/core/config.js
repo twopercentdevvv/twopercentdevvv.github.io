@@ -1,5 +1,5 @@
 window.App=window.App||{};
-App.cfg={user:'twopercentdevvv',showForks:false,refreshMin:5,discordId:'1523003744810434725',postsPath:"./data/posts.json"};
+App.cfg={user:'twopercentdevvv',showForks:false,refreshMin:5,discordId:'1523003744810434725',statusCafe:'twopercentdev',message:{endpoint:'https://api.web3forms.com/submit',key:'457a9262-46c7-47af-878d-794b9ade8b04'}};
 App.socials=[
 {id:'github',name:'GitHub',url:'https://github.com/twopercentdevvv',enabled:true,color:'#181717'},
 {id:'discord',name:'Discord',url:'https://discord.com/users/1523003744810434725',enabled:true,color:'#5865f2'},

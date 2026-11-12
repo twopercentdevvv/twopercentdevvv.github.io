@@ -1,0 +1,10 @@
+.mf{display:flex;flex-direction:column;gap:10px;min-height:100%;padding:12px 14px;background:linear-gradient(#fff,#eef3fa)}
+.mf label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--blue)}
+.mf small{color:#4a5b70}
+.mf input,.mf textarea{width:100%;padding:4px 7px;border:1px solid #8f9bb0;border-radius:2px;background:#fff;color:var(--ink);box-shadow:inset 1px 1px 2px rgba(0,20,50,.15);resize:vertical}
+.mf .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.mr{display:flex;align-items:center;gap:10px;margin-top:auto}
+.ms{flex:1;min-width:0;color:#4a5b70}
+.bt{padding:4px 22px;border:1px solid #6d7f99;border-radius:3px;color:#1a2b40;cursor:pointer;background:linear-gradient(#fdfeff,#e6eef8 49%,#d3e0f1 50%,#e8f0fa);box-shadow:inset 0 0 0 1px rgba(255,255,255,.8)}
+.bt:hover{border-color:#3c7fb1;background:linear-gradient(#f2fbff,#d5eefc 49%,#b5e0f8 50%,#d2f0fc);box-shadow:0 0 6px rgba(80,180,255,.6)}
+.bt:disabled{opacity:.6;cursor:default}

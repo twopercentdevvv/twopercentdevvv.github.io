@@ -33,7 +33,8 @@ App.taskbar=(()=>{
    if(!a){if(e.target.closest('a'))shut();return}
    const o=a.dataset.o;
    if(o==='p'){App.projects.ui();App.projects.load()}
-   else if(o==='n'){App.posts.ui();App.posts.load()}
+   else if(o==='n')App.posts.ui();
+   else if(o==='m')App.msg.ui();
    else if(o==='s')App.sidebar.toggle();
    else if(o==='l')Object.keys(App.wm.wins).forEach(k=>App.wm.close(k));
    else if(o==='r')location.reload();
