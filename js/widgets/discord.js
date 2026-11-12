@@ -50,9 +50,8 @@ App.discord=(()=>{
    cs=`<div class="dps">${em}${custom.state?`<span>${esc(custom.state)}</span>`:''}</div>`;
   }
   const g=u.primary_guild,tag=g&&g.tag&&g.identity_guild_id&&g.badge?`<span class="dpt">${img(`https://cdn.discordapp.com/clan-badges/${g.identity_guild_id}/${g.badge}.png?size=16`,'')}${esc(g.tag)}</span>`:'';
-  const dec=u.avatar_decoration_data&&u.avatar_decoration_data.asset?img(`https://cdn.discordapp.com/avatar-decoration-presets/${u.avatar_decoration_data.asset}.png?size=96`,'dec'):'';
   const bn=tint(av,u.id+(u.avatar||''));
-  $('#dcb').innerHTML=`<div class="dp"${bn?` style="--bn:${esc(bn)}"`:''}><div class="dpb"></div><div class="dpm"><div class="dav"><img src="${esc(av)}" alt="" onerror="this.hidden=true">${dec}<i style="background:${COL[s]||COL.offline}" title="${esc(LBL[s]||s)}"></i></div><div class="dpi"><div class="dpn"><b>${esc(u.global_name||u.display_name||u.username)}</b>${tag}</div><span class="dpu">${esc(u.username)} &middot; ${esc(LBL[s]||s)}</span>${cs}${list.length?'<hr>'+list.map(a=>act(a,d)).join(''):''}</div></div></div>`;
+  $('#dcb').innerHTML=`<div class="dp"${bn?` style="--bn:${esc(bn)}"`:''}><div class="dpb"></div><div class="dpm"><div class="dav"><img src="${esc(av)}" alt="" onerror="this.hidden=true"><i style="background:${COL[s]||COL.offline}" title="${esc(LBL[s]||s)}"></i></div><div class="dpi"><div class="dpn"><b>${esc(u.global_name||u.display_name||u.username)}</b>${tag}</div><span class="dpu">${esc(u.username)} &middot; ${esc(LBL[s]||s)}</span>${cs}${list.length?'<hr>'+list.map(a=>act(a,d)).join(''):''}</div></div></div>`;
   tick();
  }
  function tick(){
