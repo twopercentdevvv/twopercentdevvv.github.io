@@ -1,4 +1,4 @@
-// oneko.js: https://github.com/adryd325/oneko.js
+// based on oneko.js from https://github.com/adryd325/oneko.js
 
 (function oneko() {
   const isReducedMotion =
@@ -280,3 +280,10 @@
 
   init();
 })();
+
+document.addEventListener("touchmove", (e) => {
+  const t = e.touches[0];
+  document.dispatchEvent(new MouseEvent("mousemove", {
+    clientX: t.clientX, clientY: t.clientY
+  }));
+}, { passive: true });
